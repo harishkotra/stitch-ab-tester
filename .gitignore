@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+dashboard.html
+.idea/
+.vscode/
+
+package-lock.json
+ab-test.log

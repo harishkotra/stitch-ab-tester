@@ -1,0 +1,5 @@
+{
+  "name": "Instant A/B Test Generator",
+  "description": "A CLI tool to generate and compare UI variations using the Google Stitch SDK.",
+  "requestFramePermissions": []
+}
