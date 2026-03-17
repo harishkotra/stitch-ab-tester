@@ -1,13 +1,17 @@
-# 🚀 Stitch A/B Tester CLI
+# Stitch A/B Tester CLI
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://badge.fury.io/js/stitch-ab-tester.svg)](https://www.npmjs.com/package/stitch-ab-tester)
 
 **Stitch A/B Tester** is a high-performance CLI tool designed for developers and designers who want to rapidly prototype and test UI variations. Powered by the **Google Stitch SDK** and **Vercel AI SDK**, it uses autonomous agents to orchestrate the generation of a base design and multiple A/B variations, serving them in a beautiful, interactive dashboard.
 
+<img width="1658" height="2041" alt="screencapture-localhost-3001-2026-03-17-23_21_02" src="https://github.com/user-attachments/assets/85da3f90-d4bb-46bd-87e1-f9dbbe146d37" />
+
+<img width="1582" height="1164" alt="Screenshot at Mar 17 23-24-09" src="https://github.com/user-attachments/assets/fddebb53-497c-4f77-98ca-1da851264d48" />
+
 ---
 
-## ✨ Features
+## Features
 
 - **Autonomous Orchestration**: Uses the Vercel AI SDK to automatically handle project creation and screen generation.
 - **Prompt-to-UI**: Generate full UI designs from simple natural language descriptions.
@@ -18,7 +22,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Core Engine**: [Google Stitch SDK](https://www.npmjs.com/package/@google/stitch-sdk)
 - **AI Orchestration**: [Vercel AI SDK](https://sdk.vercel.ai/)
@@ -32,7 +36,7 @@
 
 ---
 
-## 📐 Architecture
+## Architecture
 
 ```mermaid
 graph TD
@@ -51,7 +55,7 @@ graph TD
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -70,7 +74,7 @@ Or install globally:
 npm install -g stitch-ab-tester
 ```
 
-## 🔐 Setup
+## Setup
 
 Stitch is a **Remote MCP server** that lives in the cloud. It requires a secure “handshake” to ensure that the AI agent acting on your behalf has permission to modify your designs.
 
@@ -134,7 +138,7 @@ stitch-ab "Your UI Prompt" [options]
 
 ---
 
-## 🛠 Available Tools (Stitch MCP)
+## Available Tools (Stitch MCP)
 
 This CLI utilizes the following Stitch MCP tools:
 
@@ -144,7 +148,7 @@ This CLI utilizes the following Stitch MCP tools:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Whether it's a bug fix, a new feature, or improved documentation.
 
